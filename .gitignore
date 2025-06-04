@@ -1,8 +1,11 @@
-build/temp
-dist
 
-# npm modules
+# Package manager
 node_modules
 
-# bower components
-lib/*/*
+# Generated
+tsconfig.json
+tsconfig.tsbuildinfo
+dist
+
+# Monorepo
+.turbo
